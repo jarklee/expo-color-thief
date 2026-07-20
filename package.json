@@ -1,0 +1,37 @@
+{
+  "name": "expo-color-thief",
+  "version": "0.0.1",
+  "description": "Expo module for extracting dominant colors from images using ColorThief algorithm",
+  "main": "src/index.ts",
+  "keywords": [
+    "expo",
+    "react-native",
+    "color-thief",
+    "color-extraction",
+    "dominant-color",
+    "color-palette",
+    "image-processing"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jarklee/expo-color-thief",
+    "directory": "expo-color-thief"
+  },
+  "bugs": {
+    "url": "https://github.com/jarklee/expo-color-thief/issues"
+  },
+  "author": "jarklee <jarklee@example.com>",
+  "license": "MIT",
+  "homepage": "https://github.com/jarklee/expo-color-thief",
+  "peerDependencies": {
+    "expo": "*",
+    "react": "*",
+    "react-native": "*"
+  },
+  "devDependencies": {
+    "@types/react": "~19.0.0",
+    "expo-module-scripts": "^4.1.10",
+    "expo": "~53.0.0",
+    "react-native": "0.79.1"
+  }
+}
